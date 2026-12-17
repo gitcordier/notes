@@ -1,2 +1,5 @@
 # notes
-notes about topics I am interested in
+
+## Introduction
+Notes about topics I am interested in.
+
